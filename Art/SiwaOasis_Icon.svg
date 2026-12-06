@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="38%" r="70%">
+      <stop offset="0" stop-color="#ffe9a8"/>
+      <stop offset="0.45" stop-color="#f4b552"/>
+      <stop offset="1" stop-color="#b8582a"/>
+    </radialGradient>
+    <linearGradient id="dune" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9b663"/>
+      <stop offset="1" stop-color="#b9772f"/>
+    </linearGradient>
+    <linearGradient id="duneFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d99a4c"/>
+      <stop offset="1" stop-color="#c0803a"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fd0d6"/>
+      <stop offset="1" stop-color="#1f7f9a"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0d9a6"/>
+      <stop offset="1" stop-color="#b8925a"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff1c2"/>
+      <stop offset="0.5" stop-color="#d4a24a"/>
+      <stop offset="1" stop-color="#7a4a17"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="128" cy="128" r="112"/></clipPath>
+  </defs>
+
+  <!-- gold rim -->
+  <circle cx="128" cy="128" r="124" fill="url(#rim)"/>
+  <circle cx="128" cy="128" r="114" fill="#3b2410"/>
+
+  <g clip-path="url(#disc)">
+    <!-- sky + sun -->
+    <rect width="256" height="256" fill="url(#sky)"/>
+    <circle cx="128" cy="92" r="30" fill="#fff6d2" opacity="0.95"/>
+
+    <!-- far dunes -->
+    <path d="M0 150 Q50 118 105 140 T210 128 T256 138 V256 H0Z" fill="url(#duneFar)"/>
+
+    <!-- rocky hill (Aghurmi) -->
+    <path d="M60 156 L78 128 L96 122 L118 112 L150 114 L170 126 L190 156Z" fill="#a8723a"/>
+    <path d="M60 156 L78 128 L96 122 L118 112 L124 156Z" fill="#c48a48"/>
+
+    <!-- Temple of the Oracle of Amun -->
+    <g>
+      <path d="M100 113 L106 92 L150 92 L156 113Z" fill="url(#stone)"/>
+      <rect x="104" y="88" width="48" height="5" fill="#f6e3b4"/>
+      <rect x="114" y="98" width="28" height="15" fill="#4a2c12"/>
+      <path d="M114 98 Q128 90 142 98" fill="none" stroke="#f6e3b4" stroke-width="2"/>
+      <rect x="107" y="96" width="4" height="17" fill="#e6cc92"/>
+      <rect x="145" y="96" width="4" height="17" fill="#e6cc92"/>
+      <!-- winged sun disc of Amun -->
+      <circle cx="128" cy="84" r="3.2" fill="#d23b1f"/>
+      <path d="M124.5 84 Q116 80 108 83 Q116 86 124.5 85.5Z M131.5 84 Q140 80 148 83 Q140 86 131.5 85.5Z" fill="#2f5f8a"/>
+    </g>
+
+    <!-- near dunes -->
+    <path d="M0 170 Q60 148 128 166 T256 160 V256 H0Z" fill="url(#dune)"/>
+
+    <!-- oasis pool -->
+    <ellipse cx="128" cy="196" rx="74" ry="20" fill="url(#water)"/>
+    <ellipse cx="116" cy="190" rx="34" ry="4" fill="#bff3f2" opacity="0.6"/>
+    <ellipse cx="128" cy="96" rx="0" ry="0"/>
+    <!-- pool bank grass -->
+    <path d="M54 196 Q70 182 96 180 Q72 188 60 200Z" fill="#4f8a2c"/>
+    <path d="M202 196 Q186 182 160 180 Q184 188 196 200Z" fill="#4f8a2c"/>
+
+    <!-- palms -->
+    <g id="palm">
+      <path d="M58 200 Q54 168 66 132" fill="none" stroke="#5a3616" stroke-width="6" stroke-linecap="round"/>
+      <path d="M58 200 Q54 168 66 132" fill="none" stroke="#8a5a2b" stroke-width="2.5" stroke-dasharray="3 4"/>
+      <g fill="#2f7a2a" stroke="#1d5a1c" stroke-width="1">
+        <path d="M66 132 Q44 120 26 132 Q46 126 66 136Z"/>
+        <path d="M66 132 Q50 108 30 108 Q52 116 64 136Z"/>
+        <path d="M66 132 Q72 106 92 100 Q78 116 68 136Z"/>
+        <path d="M66 132 Q92 118 108 130 Q88 126 68 136Z"/>
+        <path d="M66 132 Q84 140 94 156 Q78 144 66 136Z"/>
+        <path d="M66 132 Q46 140 40 156 Q52 142 66 136Z"/>
+      </g>
+      <circle cx="64" cy="138" r="2.6" fill="#7a3f12"/>
+      <circle cx="69" cy="139" r="2.6" fill="#7a3f12"/>
+    </g>
+    <use href="#palm" transform="translate(256 0) scale(-1 1) translate(-6 6)"/>
+    <use href="#palm" transform="translate(40 30) scale(0.62)"/>
+    <use href="#palm" transform="translate(256 0) scale(-1 1) translate(46 40) scale(0.55)"/>
+
+    <!-- caravan silhouette -->
+    <g fill="#5a3418">
+      <path d="M150 168 q3 -6 7 -4 q2 -5 6 -2 q3 0 3 4 l-1 6 h-1 l0 -4 h-9 l0 4 h-1 z"/>
+      <path d="M170 166 q3 -6 7 -4 q2 -5 6 -2 q3 0 3 4 l-1 6 h-1 l0 -4 h-9 l0 4 h-1 z"/>
+      <rect x="166" y="160" width="1.6" height="8"/>
+    </g>
+  </g>
+
+  <!-- inner rim highlight -->
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#f7dc8f" stroke-width="2"/>
+</svg>
