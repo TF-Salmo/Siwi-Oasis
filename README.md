@@ -1,29 +1,30 @@
-# Siwa Oasis — Civilization VI World Wonder
+# Siwa Oasis — Civilization VI Natural Wonder
 
-Ancient Era World Wonder. Oracle of Amun + desert caravans.
+Single-tile Natural Wonder. Oracle of Amun + desert caravans.
+Found on the map like any other natural wonder — it cannot be built.
 
 ## Placement
-- Flat **Desert** tile only (no Desert Hills, no Floodplains).
-- Unlocked by **Currency**. Cost 400.
+- Placed by the map generator on a flat **Desert** tile (not coast, not river).
+- At least 8 tiles from other natural wonders.
+- Appears in the game-setup Natural Wonders list (can be excluded there).
 
 ## Effects
-- +2 Faith, +2 Culture.
-- +2 Housing.
-- +2 Great Prophet, +1 Great Merchant points per turn.
-- Oasis + unimproved flat Desert tiles in this city: +1 Food, +1 Production (stacks with Petra).
-- +15% growth in this city and every city founded on Desert / Desert Hills.
-- +1 Trade Route capacity.
-- +3 Gold on international trade routes from this city.
-- Recon + cavalry units: +1 Movement and +10 HP heal per turn on Desert / Desert Hills.
+- Passable and workable. No city can be founded on it.
+- Provides fresh water. Appeal +2.
+- Wonder tile: +3 Food, +1 Gold, +2 Faith, +2 Culture.
+- Every adjacent tile: +1 Food, +1 Gold.
 
 ## Install
 1. Copy this folder to `Documents\My Games\Sid Meier's Civilization VI\Mods\SiwaOasis`.
-2. Start Civ VI → Additional Content → Mods → enable **Siwa Oasis (World Wonder)**.
+2. Start Civ VI → Additional Content → Mods → enable **Siwa Oasis (Natural Wonder)**.
+3. Start a **new** game (natural wonders are placed at map creation).
 
 ## Files
 - `SiwaOasis.modinfo` — mod definition.
-- `Data/SiwaOasis_Gameplay.sql` — wonder, modifiers, unit ability.
+- `Data/SiwaOasis_Gameplay.sql` — feature, placement, yields.
+- `Data/SiwaOasis_Config.sql` — game-setup Natural Wonders list entry.
 - `Text/SiwaOasis_Text.xml` — English text.
 
 ## Not yet included
-- Custom 3D landmark model and wonder icon (the wonder works, but shows no unique art).
+- Custom 3D map art and wonder icon. The tile works but looks like plain desert;
+  the setup list uses the base Oasis icon.

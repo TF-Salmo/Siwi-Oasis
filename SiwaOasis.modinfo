@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="a768f5c4-39c2-4ade-9f8e-ecdf8e5ae934" version="1">
+<Mod id="a768f5c4-39c2-4ade-9f8e-ecdf8e5ae934" version="2">
   <Properties>
-    <Name>Siwa Oasis (World Wonder)</Name>
-    <Teaser>A desert World Wonder: the Oracle of Amun and the caravan oasis of Siwa.</Teaser>
-    <Description>Adds the Siwa Oasis, an Ancient Era World Wonder built on flat Desert. Faith, Culture, Housing, desert tile yields, trade and desert unit bonuses.</Description>
+    <Name>Siwa Oasis (Natural Wonder)</Name>
+    <Teaser>A desert Natural Wonder: the Oracle of Amun and the caravan oasis of Siwa.</Teaser>
+    <Description>Adds the Siwa Oasis, a single-tile Natural Wonder found on flat Desert. Fresh water, Food, Gold, Faith and Culture on the tile; +1 Food and +1 Gold on every adjacent tile.</Description>
     <Authors>TF-Salmo</Authors>
     <AffectsSavedGames>1</AffectsSavedGames>
     <CompatibleVersions>1.2,2.0</CompatibleVersions>
   </Properties>
+  <FrontEndActions>
+    <UpdateDatabase id="SiwaOasis_Config">
+      <File>Data/SiwaOasis_Config.sql</File>
+    </UpdateDatabase>
+    <UpdateText id="SiwaOasis_FrontEndText">
+      <File>Text/SiwaOasis_Text.xml</File>
+    </UpdateText>
+  </FrontEndActions>
   <InGameActions>
     <UpdateDatabase id="SiwaOasis_Gameplay">
       <File>Data/SiwaOasis_Gameplay.sql</File>
@@ -17,6 +25,7 @@
     </UpdateText>
   </InGameActions>
   <Files>
+    <File>Data/SiwaOasis_Config.sql</File>
     <File>Data/SiwaOasis_Gameplay.sql</File>
     <File>Text/SiwaOasis_Text.xml</File>
   </Files>
