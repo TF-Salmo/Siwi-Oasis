@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="a768f5c4-39c2-4ade-9f8e-ecdf8e5ae934" version="2">
+<Mod id="a768f5c4-39c2-4ade-9f8e-ecdf8e5ae934" version="3">
   <Properties>
     <Name>Siwa Oasis (Natural Wonder)</Name>
     <Teaser>A desert Natural Wonder: the Oracle of Amun and the caravan oasis of Siwa.</Teaser>
@@ -12,6 +12,12 @@
     <UpdateDatabase id="SiwaOasis_Config">
       <File>Data/SiwaOasis_Config.sql</File>
     </UpdateDatabase>
+    <UpdateIcons id="SiwaOasis_FrontEndIcons">
+      <File>Data/SiwaOasis_Icons.sql</File>
+    </UpdateIcons>
+    <UpdateArt id="SiwaOasis_FrontEndArt">
+      <File>SiwaOasis.dep</File>
+    </UpdateArt>
     <UpdateText id="SiwaOasis_FrontEndText">
       <File>Text/SiwaOasis_Text.xml</File>
     </UpdateText>
@@ -20,13 +26,22 @@
     <UpdateDatabase id="SiwaOasis_Gameplay">
       <File>Data/SiwaOasis_Gameplay.sql</File>
     </UpdateDatabase>
+    <UpdateIcons id="SiwaOasis_Icons">
+      <File>Data/SiwaOasis_Icons.sql</File>
+    </UpdateIcons>
+    <UpdateArt id="SiwaOasis_Art">
+      <File>SiwaOasis.dep</File>
+    </UpdateArt>
     <UpdateText id="SiwaOasis_Text">
       <File>Text/SiwaOasis_Text.xml</File>
     </UpdateText>
   </InGameActions>
   <Files>
+    <File>SiwaOasis.dep</File>
+    <File>ArtDefs/Features.artdef</File>
     <File>Data/SiwaOasis_Config.sql</File>
     <File>Data/SiwaOasis_Gameplay.sql</File>
+    <File>Data/SiwaOasis_Icons.sql</File>
     <File>Text/SiwaOasis_Text.xml</File>
   </Files>
 </Mod>

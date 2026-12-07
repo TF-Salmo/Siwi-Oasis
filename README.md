@@ -25,6 +25,8 @@ Found on the map like any other natural wonder — it cannot be built.
 - `Data/SiwaOasis_Config.sql` — game-setup Natural Wonders list entry.
 - `Text/SiwaOasis_Text.xml` — English text.
 
-## Not yet included
-- Custom 3D map art and wonder icon. The tile works but looks like plain desert;
-  the setup list uses the base Oasis icon.
+## Art
+- Map: reuses the base-game Oasis 3D landmark and strategic-view icon (`ArtDefs/Features.artdef`, `SiwaOasis.dep`).
+- Discovery: standard single-hex natural wonder camera reveal (`NWON_SingleHex_Camera_Anim`).
+- Icon: `ICON_FEATURE_SIWA_OASIS` points at the base Oasis icon (`Data/SiwaOasis_Icons.sql`).
+- The `Art/` PNGs are source artwork only; using them in-game needs cooking in the Civ VI SDK.
